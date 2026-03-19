@@ -1,0 +1,1690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0f1117">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="MenuVora AI Systems — Restaurant website, QR menu & online ordering. CIN: U62099HR2026PTC142578">
+<title>MenuVora AI Systems Pvt. Ltd. – Plans & Legal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+
+<style>
+/* ═══════════════════════════════════════════════════
+   RESET & TOKENS
+═══════════════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; max-width: 100%; overflow-x: hidden; }
+body { font-family: 'DM Sans', sans-serif; background: #fff; color: #1a1915;
+       -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+:root {
+  --g400: #3db870; --g500: #22a05a; --g600: #167a42;
+  --g50:  #f0faf4; --g100: #d4f0df;
+  --n900: #0f1117; --n800: #1a1915; --n700: #2a2925;
+  --n600: #3c3b36; --n400: #9a9890; --n200: #deddd8;
+  --n100: #efefec; --n50:  #f8f8f6; --white: #fff;
+  --blue: #4a90e2; --amber: #f59e0b; --red: #d0412a;
+  --rXS: 6px; --rSM: 10px; --rMD: 14px; --rLG: 20px; --rXL: 28px;
+  --fH: 'Syne', sans-serif; --fB: 'DM Sans', sans-serif;
+  --nav-h: 58px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,.10);
+  --shadow-lg: 0 12px 40px rgba(0,0,0,.14);
+}
+
+/* ═══════════════════════════════════════════════════
+   GLOBAL MOBILE SAFETY
+═══════════════════════════════════════════════════ */
+button, a, [data-plan], label, input, select, textarea {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+input, select, textarea {
+  font-size: 16px !important; /* Prevent iOS zoom */
+  -webkit-appearance: none;
+  border-radius: 0;
+}
+
+/* ═══════════════════════════════════════════════════
+   SITE NAV
+═══════════════════════════════════════════════════ */
+.mv-nav {
+  position: sticky; top: 0; z-index: 8000;
+  background: var(--n900);
+  border-bottom: 1px solid rgba(255,255,255,.07);
+  height: var(--nav-h);
+  display: flex; align-items: center;
+  padding: 0 28px;
+  gap: 12px;
+}
+.mv-nav-logo {
+  font-family: var(--fH); font-size: 19px; font-weight: 800;
+  color: #fff; text-decoration: none; cursor: pointer;
+  flex-shrink: 0; letter-spacing: -0.01em;
+  border: none; background: none;
+}
+.mv-nav-logo span { color: var(--g400); }
+.mv-nav-links { display: flex; gap: 2px; flex-wrap: wrap; flex: 1; }
+.mv-nav-btn {
+  background: none; border: none;
+  color: rgba(255,255,255,.5); font-family: var(--fB);
+  font-size: 13px; font-weight: 400; padding: 6px 12px;
+  border-radius: var(--rSM); cursor: pointer; transition: all .15s;
+  white-space: nowrap; text-decoration: none; display: inline-block;
+}
+.mv-nav-btn:hover { background: rgba(255,255,255,.07); color: #fff; }
+.mv-nav-btn.active { background: rgba(61,184,112,.15); color: var(--g400); font-weight: 500; }
+
+/* ═══════════════════════════════════════════════════
+   PAGE SHOW/HIDE
+═══════════════════════════════════════════════════ */
+.mv-page { display: none; }
+.mv-page.visible { display: block; }
+
+/* ═══════════════════════════════════════════════════
+   ████  PRICING PAGE  ████
+═══════════════════════════════════════════════════ */
+.pricing-wrap { max-width: 1100px; margin: 0 auto; padding: 64px 24px 80px; }
+
+/* Hero */
+.pricing-hero { text-align: center; margin-bottom: 52px; }
+.p-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--g50); border: 1px solid var(--g100);
+  border-radius: 999px; padding: 5px 14px;
+  font-size: 11px; font-weight: 600; color: var(--g600);
+  letter-spacing: .08em; text-transform: uppercase; margin-bottom: 20px;
+}
+.p-eyebrow-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--g400); animation: blink 2s ease-in-out infinite;
+}
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.3} }
+.pricing-hero h1 {
+  font-family: var(--fH); font-size: clamp(30px,5vw,52px);
+  font-weight: 800; line-height: 1.1; letter-spacing: -.025em;
+  margin-bottom: 16px; color: var(--n800);
+}
+.pricing-hero h1 em { color: var(--g500); font-style: normal; }
+.pricing-hero p {
+  font-size: 16px; color: var(--n400); line-height: 1.7;
+  max-width: 500px; margin: 0 auto 28px; font-weight: 300;
+}
+
+/* Billing toggle */
+.billing-toggle {
+  display: inline-flex; background: var(--n100);
+  border-radius: 999px; padding: 4px; gap: 2px;
+}
+.billing-toggle button {
+  border: none; background: transparent;
+  border-radius: 999px; padding: 8px 22px;
+  font-family: var(--fB); font-size: 13px; font-weight: 500;
+  color: var(--n400); cursor: pointer; transition: all .2s;
+}
+.billing-toggle button.active {
+  background: var(--white); color: var(--n800);
+  box-shadow: var(--shadow-sm);
+}
+.save-chip {
+  display: inline-block; background: var(--g400); color: #fff;
+  font-size: 10px; font-weight: 700; padding: 2px 7px;
+  border-radius: 999px; margin-left: 5px; vertical-align: middle;
+}
+
+/* Trust bar */
+.trust-bar {
+  display: flex; justify-content: center; flex-wrap: wrap;
+  gap: 10px 28px; padding: 18px 20px; margin: 36px 0 48px;
+  background: var(--n50); border: 1px solid var(--n100);
+  border-radius: var(--rLG);
+}
+.trust-item { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--n400); }
+.trust-item strong { color: var(--n700); font-weight: 500; }
+
+/* Plan cards grid */
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px; margin-bottom: 72px;
+}
+.plan-card {
+  background: var(--white); border: 1.5px solid var(--n100);
+  border-radius: var(--rXL); padding: 28px 22px 22px;
+  display: flex; flex-direction: column;
+  transition: box-shadow .2s, border-color .2s;
+  position: relative; overflow: hidden;
+}
+.plan-card:hover { box-shadow: var(--shadow-md); border-color: var(--n200); }
+.plan-card.featured {
+  background: var(--n900); border-color: var(--g400);
+  border-width: 2px; color: #fff;
+}
+.plan-card.featured::after {
+  content: ''; position: absolute; top: 0; left: 0; right: 0;
+  height: 3px; background: linear-gradient(90deg, var(--g400), #6ee7a0);
+}
+.plan-badge {
+  position: absolute; top: 14px; right: 14px;
+  background: var(--g400); color: #fff;
+  font-size: 9px; font-weight: 700; padding: 3px 9px;
+  border-radius: 999px; letter-spacing: .06em; text-transform: uppercase;
+}
+.plan-icon {
+  width: 38px; height: 38px; border-radius: var(--rSM);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 17px; margin-bottom: 14px;
+  background: var(--n50);
+}
+.plan-card.featured .plan-icon { background: rgba(255,255,255,.1); }
+.plan-name {
+  font-family: var(--fH); font-size: 17px; font-weight: 700;
+  margin-bottom: 3px; color: inherit;
+}
+.plan-target { font-size: 12px; color: var(--n400); margin-bottom: 18px; line-height: 1.4; }
+.plan-card.featured .plan-target { color: rgba(255,255,255,.45); }
+
+.price-row { display: flex; align-items: baseline; gap: 3px; margin-bottom: 2px; }
+.price-curr { font-size: 17px; font-weight: 500; color: var(--n400); margin-top: 3px; }
+.plan-card.featured .price-curr { color: rgba(255,255,255,.6); }
+.price-amt {
+  font-family: var(--fH); font-size: 36px; font-weight: 800;
+  line-height: 1; letter-spacing: -.02em; color: var(--n800);
+}
+.plan-card.featured .price-amt { color: #fff; }
+.price-per { font-size: 12px; color: var(--n400); margin-bottom: 18px; }
+.plan-card.featured .price-per { color: rgba(255,255,255,.45); }
+.price-annual-note {
+  font-size: 11px; color: var(--g500); font-weight: 500;
+  margin-bottom: 18px; margin-top: -12px; display: none;
+}
+.price-annual-note.show { display: block; }
+.plan-card.featured .price-annual-note { color: #6ee7a0; }
+
+.plan-divider { height: 1px; background: var(--n100); margin-bottom: 18px; }
+.plan-card.featured .plan-divider { background: rgba(255,255,255,.1); }
+
+.plan-features { list-style: none; display: flex; flex-direction: column; gap: 9px; flex: 1; margin-bottom: 22px; }
+.plan-features li { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; color: var(--n600); line-height: 1.4; }
+.plan-card.featured .plan-features li { color: rgba(255,255,255,.75); }
+.plan-features li.dim { opacity: .35; }
+.feat-check {
+  width: 15px; height: 15px; border-radius: 50%;
+  background: var(--g100); display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 1px;
+}
+.plan-card.featured .feat-check { background: rgba(61,184,112,.25); }
+.feat-x {
+  width: 15px; height: 15px; border-radius: 50%;
+  background: var(--n100); display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 1px;
+}
+.plan-card.featured .feat-x { background: rgba(255,255,255,.08); }
+
+/* CTA buttons on plan cards */
+.plan-cta {
+  display: block; width: 100%; padding: 12px;
+  border-radius: var(--rSM); font-family: var(--fB); font-size: 14px;
+  font-weight: 500; cursor: pointer; text-align: center;
+  text-decoration: none; border: 1.5px solid var(--n200);
+  background: transparent; color: var(--n800); transition: all .18s;
+}
+.plan-cta:hover { background: var(--n50); border-color: var(--n400); }
+.plan-cta:active { opacity: .7; }
+.plan-card.featured .plan-cta {
+  background: var(--g400); border-color: var(--g400); color: #fff;
+}
+.plan-card.featured .plan-cta:hover { background: var(--g500); border-color: var(--g500); }
+
+/* Comparison table */
+.compare-section { margin-bottom: 72px; }
+.section-heading {
+  font-family: var(--fH); font-size: 26px; font-weight: 700;
+  color: var(--n800); margin-bottom: 4px; letter-spacing: -.01em;
+}
+.section-sub { font-size: 14px; color: var(--n400); margin-bottom: 24px; }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: var(--rMD); }
+table.cmp-table {
+  width: 100%; border-collapse: collapse; font-size: 13px; min-width: 580px;
+}
+.cmp-table th {
+  padding: 11px 16px; background: var(--n50); font-family: var(--fH);
+  font-weight: 600; font-size: 11px; color: var(--n400);
+  text-align: center; border-bottom: 1.5px solid var(--n100);
+}
+.cmp-table th:first-child { text-align: left; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; }
+.cmp-table th.feat-col { background: var(--n900); color: #fff; }
+.cmp-table td {
+  padding: 11px 16px; border-bottom: 1px solid var(--n100);
+  text-align: center; color: var(--n400); vertical-align: middle;
+}
+.cmp-table td:first-child { text-align: left; color: var(--n700); font-weight: 400; }
+.cmp-table td.feat-col { background: #f6fdf8; }
+.cmp-table tr.grp td {
+  background: var(--n50); font-size: 10px; font-weight: 700;
+  color: var(--n400); letter-spacing: .07em; text-transform: uppercase; padding: 7px 16px;
+}
+.cmp-table tr.grp td.feat-col { background: #ecf8f0; }
+.cmp-table tr:last-child td { border-bottom: none; }
+.t-yes { display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--g100); }
+.t-yes svg { width:9px;height:9px; }
+.t-no  { display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--n100); }
+.t-no svg { width:9px;height:9px; }
+.t-val { font-size:11px;font-weight:600;color:var(--n700); }
+
+/* FAQ */
+.faq-section { margin-bottom: 72px; }
+.faq-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(300px,1fr)); gap: 14px; }
+.faq-item {
+  background: var(--n50); border: 1px solid var(--n100);
+  border-radius: var(--rLG); padding: 18px 20px; cursor: pointer;
+  transition: border-color .15s;
+}
+.faq-item:hover { border-color: var(--n200); }
+.faq-q { font-family: var(--fH); font-size: 14px; font-weight: 600; color: var(--n800); line-height: 1.4; margin-bottom: 7px; }
+.faq-a { font-size: 13px; color: var(--n400); line-height: 1.6; font-weight: 300; }
+
+/* Bottom CTA */
+.bottom-cta {
+  background: var(--n900); border-radius: var(--rXL);
+  padding: 52px 40px; text-align: center; position: relative; overflow: hidden;
+}
+.bottom-cta::before {
+  content:''; position:absolute; top:-80px; left:50%; transform:translateX(-50%);
+  width:400px; height:300px;
+  background: radial-gradient(ellipse at center, rgba(61,184,112,.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+.bottom-cta h2 {
+  font-family: var(--fH); font-size: clamp(22px,4vw,38px);
+  font-weight: 800; color: #fff; margin-bottom: 12px;
+  letter-spacing: -.02em; position: relative;
+}
+.bottom-cta h2 em { color: var(--g400); font-style: normal; }
+.bottom-cta p { font-size: 15px; color: rgba(255,255,255,.45); margin-bottom: 28px; font-weight: 300; position: relative; }
+.btn-group { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; position: relative; }
+.btn-primary {
+  background: var(--g400); color: #fff; border: none;
+  border-radius: var(--rSM); padding: 13px 26px;
+  font-family: var(--fB); font-size: 14px; font-weight: 500;
+  cursor: pointer; transition: background .18s; text-decoration: none;
+  display: inline-block;
+}
+.btn-primary:hover { background: var(--g500); }
+.btn-primary:active { opacity: .8; }
+.btn-secondary {
+  background: transparent; color: rgba(255,255,255,.6);
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: var(--rSM); padding: 13px 26px;
+  font-family: var(--fB); font-size: 14px; font-weight: 400;
+  cursor: pointer; transition: all .18s; text-decoration: none;
+  display: inline-block;
+}
+.btn-secondary:hover { border-color: rgba(255,255,255,.5); color: #fff; }
+
+/* Pricing compliance footer strip */
+.pricing-footer-strip {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 20px; margin-top: 40px; padding-top: 24px;
+  border-top: 1px solid var(--n100); font-size: 12px; color: var(--n400);
+}
+.pricing-footer-strip a { color: var(--n400); text-decoration: none; }
+.pricing-footer-strip a:hover { color: var(--g500); }
+
+/* ═══════════════════════════════════════════════════
+   ████  CHECKOUT MODAL  ████
+═══════════════════════════════════════════════════ */
+#modal-overlay {
+  display: none;
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.6);
+  z-index: 9999;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 20px 12px;
+  padding-bottom: calc(20px + env(safe-area-inset-bottom));
+}
+#modal-box {
+  background: var(--white); border-radius: var(--rXL);
+  width: 100%; max-width: 460px;
+  margin: 0 auto; padding: 30px 24px;
+  position: relative; box-shadow: var(--shadow-lg);
+}
+.modal-close {
+  position: absolute; top: 14px; right: 16px;
+  background: var(--n100); border: none;
+  width: 30px; height: 30px; border-radius: 50%;
+  font-size: 16px; color: var(--n400); cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: all .15s; line-height: 1;
+}
+.modal-close:hover { background: var(--n200); color: var(--n800); }
+
+/* Modal plan header */
+.modal-plan-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 20px; gap: 12px;
+}
+.modal-plan-title { font-family: var(--fH); font-size: 20px; font-weight: 800; color: var(--n800); }
+.modal-plan-sub   { font-size: 12px; color: var(--n400); margin-top: 2px; line-height: 1.4; }
+.modal-price-block { text-align: right; flex-shrink: 0; }
+.modal-price-amt  { font-family: var(--fH); font-size: 26px; font-weight: 800; color: var(--n800); }
+.modal-price-per  { font-size: 11px; color: var(--n400); }
+.modal-divider    { height: 1px; background: var(--n100); margin-bottom: 20px; }
+
+/* Modal step 1 */
+#modal-step1 { }
+.form-label { font-size: 13px; font-weight: 500; color: var(--n800); margin-bottom: 12px; }
+.form-fields { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+.form-input {
+  width: 100%; padding: 11px 14px;
+  border: 1.5px solid var(--n100); border-radius: var(--rSM);
+  font-size: 15px; font-family: var(--fB);
+  color: var(--n800); outline: none; transition: border-color .15s;
+  background: var(--white);
+}
+.form-input::placeholder { color: var(--n400); }
+.form-input:focus { border-color: var(--g400); }
+
+/* Modal billing toggle */
+.modal-billing-row { display: flex; gap: 8px; margin-bottom: 18px; }
+.modal-bill-btn {
+  flex: 1; padding: 9px; border-radius: var(--rSM);
+  border: 1.5px solid var(--n200); background: transparent;
+  color: var(--n600); font-size: 13px; font-weight: 500;
+  cursor: pointer; font-family: var(--fB); transition: all .15s;
+}
+.modal-bill-btn.active {
+  background: var(--g400); border-color: var(--g400); color: #fff;
+}
+
+/* Payment gateway selector */
+.pg-label { font-size: 13px; font-weight: 500; color: var(--n800); margin-bottom: 10px; }
+.pg-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; margin-bottom: 16px; }
+.pg-btn {
+  padding: 10px 6px; border-radius: var(--rSM);
+  border: 1.5px solid var(--n100); background: var(--white);
+  font-size: 12px; font-weight: 600; color: var(--n400);
+  cursor: pointer; font-family: var(--fB); transition: all .15s; text-align: center;
+}
+.pg-btn .pg-icon { font-size: 16px; display: block; margin-bottom: 4px; }
+.pg-btn.active {
+  border-color: var(--g400); background: var(--g50);
+  color: var(--g600); border-width: 2px;
+}
+#pg-note {
+  font-size: 11px; color: var(--n400); line-height: 1.5;
+  margin-bottom: 16px; min-height: 32px;
+}
+
+/* Error */
+#modal-error {
+  display: none; color: var(--red);
+  font-size: 12px; margin-bottom: 12px;
+  background: #fff4f2; border: 1px solid #f8d5ce;
+  border-radius: var(--rSM); padding: 8px 12px;
+}
+
+/* Pay button */
+.pay-btn {
+  width: 100%; padding: 14px; background: var(--g400); color: #fff;
+  border: none; border-radius: var(--rSM); font-size: 15px;
+  font-weight: 600; cursor: pointer; font-family: var(--fB);
+  transition: background .18s; display: flex; align-items: center;
+  justify-content: center; gap: 8px;
+}
+.pay-btn:hover { background: var(--g500); }
+.pay-btn:active { opacity: .85; }
+.pay-btn:disabled { background: var(--n200); color: var(--n400); cursor: not-allowed; }
+.ssl-note { text-align: center; margin-top: 10px; font-size: 11px; color: var(--n400); }
+
+/* Step 2: success */
+#modal-step2 {
+  display: none; text-align: center; padding: 16px 0;
+}
+.success-icon {
+  width: 60px; height: 60px; background: var(--g50);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 16px; font-size: 28px;
+}
+.success-title { font-family: var(--fH); font-size: 22px; font-weight: 800; color: var(--n800); margin-bottom: 8px; }
+.success-sub   { font-size: 14px; color: var(--n400); line-height: 1.6; margin-bottom: 24px; }
+.success-txn   { font-size: 12px; color: var(--n400); margin-bottom: 18px; font-family: monospace; background: var(--n50); padding: 8px 12px; border-radius: var(--rSM); }
+
+/* ═══════════════════════════════════════════════════
+   ████  COMPLIANCE PAGE  ████
+═══════════════════════════════════════════════════ */
+.compliance-layout { display: flex; min-height: calc(100vh - var(--nav-h)); }
+.comp-sidebar {
+  width: 230px; flex-shrink: 0; background: var(--n50);
+  border-right: 1px solid var(--n100); padding: 24px 0;
+  position: sticky; top: var(--nav-h); height: calc(100vh - var(--nav-h));
+  overflow-y: auto;
+}
+.comp-sidebar-label {
+  font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--n400); padding: 0 18px; margin-bottom: 6px;
+}
+.comp-sidebar a {
+  display: flex; align-items: center; gap: 9px; padding: 9px 18px;
+  font-size: 13px; color: var(--n600); text-decoration: none;
+  border-left: 3px solid transparent; transition: all .14s;
+}
+.comp-sidebar a:hover { background: var(--n100); color: var(--n800); }
+.comp-sidebar a.active { background: var(--g50); color: var(--g600); border-left-color: var(--g400); font-weight: 500; }
+.comp-sidebar-dot { width: 5px; height: 5px; border-radius: 50%; background: currentColor; flex-shrink: 0; }
+.comp-sidebar-sep { height: 1px; background: var(--n100); margin: 10px 18px; }
+
+.comp-main { flex: 1; padding: 48px 52px 80px; max-width: 860px; }
+
+.comp-section { margin-bottom: 72px; scroll-margin-top: calc(var(--nav-h) + 20px); }
+.comp-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--g50); border: 1px solid var(--g100);
+  border-radius: 999px; padding: 4px 11px;
+  font-size: 10px; font-weight: 700; color: var(--g600);
+  letter-spacing: .08em; text-transform: uppercase; margin-bottom: 10px;
+}
+.comp-section h2 {
+  font-family: var(--fH); font-size: 28px; font-weight: 800;
+  color: var(--n800); margin-bottom: 5px; letter-spacing: -.01em;
+}
+.comp-meta {
+  font-size: 12px; color: var(--n400); margin-bottom: 22px;
+  padding-bottom: 18px; border-bottom: 1px solid var(--n100);
+}
+.comp-section p { font-size: 14px; color: var(--n600); line-height: 1.8; margin-bottom: 14px; font-weight: 300; }
+.comp-section h3 { font-family: var(--fH); font-size: 15px; font-weight: 700; color: var(--n800); margin: 22px 0 8px; }
+.comp-section ul, .comp-section ol { padding-left: 20px; margin-bottom: 14px; }
+.comp-section li { font-size: 14px; color: var(--n600); line-height: 1.8; margin-bottom: 4px; font-weight: 300; }
+.comp-section strong { font-weight: 500; color: var(--n700); }
+.comp-section a { color: var(--g500); }
+
+.info-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 12px; margin: 18px 0; }
+.info-card {
+  background: var(--n50); border: 1px solid var(--n100);
+  border-radius: var(--rLG); padding: 16px 18px;
+}
+.info-card-lbl { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--n400); margin-bottom: 5px; }
+.info-card-val { font-size: 14px; font-weight: 500; color: var(--n800); line-height: 1.5; }
+.info-card-val a { color: var(--g500); text-decoration: none; }
+
+.highlight-box {
+  background: var(--g50); border: 1px solid var(--g100);
+  border-radius: var(--rLG); padding: 16px 20px; margin: 18px 0;
+}
+.highlight-box p { color: var(--g600); margin-bottom: 0; font-weight: 400; }
+
+.warning-box {
+  background: #fffbeb; border: 1px solid #fde68a;
+  border-radius: var(--rLG); padding: 16px 20px; margin: 18px 0;
+}
+.warning-box p { color: #92400e; margin-bottom: 0; font-weight: 400; }
+
+.policy-table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 14px 0; }
+.policy-table th { background: var(--n50); padding: 10px 14px; text-align: left; font-weight: 600; font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: var(--n400); border-bottom: 1px solid var(--n100); }
+.policy-table td { padding: 10px 14px; border-bottom: 1px solid var(--n100); color: var(--n600); vertical-align: top; line-height: 1.6; font-weight: 300; }
+.policy-table tr:last-child td { border-bottom: none; }
+
+.flow-list { display: flex; flex-direction: column; gap: 0; margin: 20px 0; }
+.flow-item { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--n100); }
+.flow-item:last-child { border-bottom: none; }
+.flow-num {
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--n900); color: #fff;
+  font-family: var(--fH); font-size: 12px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.flow-item.green .flow-num { background: var(--g500); }
+.flow-title { font-size: 14px; font-weight: 500; color: var(--n800); margin-bottom: 3px; }
+.flow-desc  { font-size: 13px; color: var(--n400); line-height: 1.6; font-weight: 300; }
+
+.pg-badge-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0; }
+.pg-badge-item {
+  display: flex; align-items: center; gap: 6px; background: var(--n50);
+  border: 1px solid var(--n100); border-radius: var(--rSM);
+  padding: 7px 12px; font-size: 12px; font-weight: 500; color: var(--n700);
+}
+
+/* ═══════════════════════════════════════════════════
+   COMBINED FOOTER
+═══════════════════════════════════════════════════ */
+.site-footer {
+  background: var(--n900); color: rgba(255,255,255,.4);
+  text-align: center; padding: 28px 24px;
+  font-size: 12px; line-height: 1.9; font-family: var(--fB);
+}
+.site-footer strong { color: rgba(255,255,255,.7); }
+.site-footer a { color: var(--g400); text-decoration: none; }
+.footer-links {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 4px 18px; margin: 10px 0;
+}
+.footer-links a { color: rgba(255,255,255,.4); font-size: 12px; transition: color .15s; }
+.footer-links a:hover { color: var(--g400); }
+.footer-cin { font-size: 11px; color: rgba(255,255,255,.22); margin-top: 8px; letter-spacing: .03em; }
+
+/* ═══════════════════════════════════════════════════
+   RESPONSIVE — MOBILE
+═══════════════════════════════════════════════════ */
+@media (max-width: 640px) {
+  /* Nav */
+  .mv-nav { padding: 0 14px; height: auto; min-height: var(--nav-h); flex-wrap: wrap; gap: 0; padding-top: 6px; padding-bottom: 6px; }
+  .mv-nav-logo { font-size: 17px; }
+  .mv-nav-links { gap: 1px; }
+  .mv-nav-btn { padding: 5px 7px; font-size: 11px; }
+
+  /* Pricing */
+  .pricing-wrap { padding: 28px 14px 48px; }
+  .plans-grid { grid-template-columns: 1fr !important; gap: 14px; }
+  .bottom-cta { padding: 28px 18px; }
+  .btn-group { flex-direction: column; align-items: stretch; }
+  .btn-primary, .btn-secondary { width: 100%; text-align: center; }
+  .trust-bar { gap: 8px 16px; padding: 14px; }
+  .faq-grid { grid-template-columns: 1fr; }
+  .table-scroll { border-radius: var(--rSM); }
+
+  /* Modal */
+  #modal-box { padding: 22px 16px; border-radius: var(--rLG); }
+  .pg-grid { grid-template-columns: repeat(3,1fr); gap: 6px; }
+
+  /* Compliance */
+  .comp-sidebar { display: none; }
+  .comp-main { padding: 24px 16px 48px; }
+  .comp-section h2 { font-size: 22px; }
+  .info-grid { grid-template-columns: 1fr; }
+
+  /* Footer */
+  .site-footer { padding: 20px 14px; }
+}
+
+@media (min-width: 641px) and (max-width: 960px) {
+  .plans-grid { grid-template-columns: repeat(2,1fr) !important; }
+}
+
+@media (min-width: 961px) and (max-width: 1100px) {
+  .plans-grid { grid-template-columns: repeat(4,1fr); }
+  .plan-card { padding: 22px 16px 18px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════
+     SITE-WIDE NAV
+═══════════════════════════ -->
+<nav class="mv-nav" role="navigation" aria-label="Main navigation">
+  <button class="mv-nav-logo" id="nav-logo" aria-label="MenuVora Home">Menu<span>Vora</span></button>
+  <div class="mv-nav-links" role="menubar">
+    <button class="mv-nav-btn active" id="nav-pricing"    role="menuitem" data-page="pricing">Pricing</button>
+    <button class="mv-nav-btn"        id="nav-about"      role="menuitem" data-page="compliance" data-section="about">About</button>
+    <button class="mv-nav-btn"        id="nav-contact"    role="menuitem" data-page="compliance" data-section="contact">Contact</button>
+    <button class="mv-nav-btn"        id="nav-terms"      role="menuitem" data-page="compliance" data-section="terms">Terms</button>
+    <button class="mv-nav-btn"        id="nav-privacy"    role="menuitem" data-page="compliance" data-section="privacy">Privacy</button>
+    <button class="mv-nav-btn"        id="nav-refund"     role="menuitem" data-page="compliance" data-section="refund">Refund</button>
+    <button class="mv-nav-btn"        id="nav-payment"    role="menuitem" data-page="compliance" data-section="payment">Payment</button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════
+     PRICING PAGE
+═══════════════════════════ -->
+<div class="mv-page visible" id="page-pricing">
+
+<div class="pricing-wrap">
+
+  <!-- Hero -->
+  <div class="pricing-hero">
+    <div class="p-eyebrow"><span class="p-eyebrow-dot"></span>Restaurant SaaS — India</div>
+    <h1>Simple pricing for every<br><em>restaurant size</em></h1>
+    <p>All plans include free setup, free SSL, and a dedicated WhatsApp support line. No hidden fees.</p>
+
+    <!-- Billing toggle -->
+    <div class="billing-toggle" role="group" aria-label="Billing cycle">
+      <button id="btn-monthly" class="active" onclick="setMonthly()">Monthly</button>
+      <button id="btn-annual"  onclick="setAnnual()">Annual <span class="save-chip">Save 17%</span></button>
+    </div>
+  </div>
+
+  <!-- Trust bar -->
+  <div class="trust-bar" role="list">
+    <div class="trust-item" role="listitem">✅ <strong>Free setup</strong> included</div>
+    <div class="trust-item" role="listitem">🔄 <strong>Cancel</strong> anytime</div>
+    <div class="trust-item" role="listitem">📞 <strong>30-min</strong> live onboarding</div>
+    <div class="trust-item" role="listitem">🔒 <strong>SSL</strong> + PCI-DSS payments</div>
+    <div class="trust-item" role="listitem">🇮🇳 <strong>Made</strong> for India</div>
+  </div>
+
+  <!-- Plan cards -->
+  <div class="plans-grid" id="plans-grid">
+
+    <!-- Basic -->
+    <div class="plan-card" role="article" aria-label="Basic Plan">
+      <div class="plan-icon">🍵</div>
+      <div class="plan-name">Basic</div>
+      <div class="plan-target">Small cafés, new restaurants getting started online</div>
+      <div class="price-row">
+        <span class="price-curr">₹</span>
+        <span class="price-amt" id="price-basic">999</span>
+      </div>
+      <div class="price-per">/month</div>
+      <div class="price-annual-note" id="note-basic">₹9,990/yr · saves ₹1,998</div>
+      <div class="plan-divider"></div>
+      <ul class="plan-features">
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Restaurant website (3 pages)</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Digital QR menu</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>WhatsApp order alerts</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Free SSL + hosting</li>
+        <li class="dim"><span class="feat-x"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span>Online ordering & payments</li>
+        <li class="dim"><span class="feat-x"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span>Analytics dashboard</li>
+      </ul>
+      <a href="#" class="plan-cta" data-plan="Basic" data-monthly="999" data-annual="9990" role="button" aria-label="Get started with Basic plan">Get started →</a>
+    </div>
+
+    <!-- Standard (Featured) -->
+    <div class="plan-card featured" role="article" aria-label="Standard Plan — Most popular">
+      <span class="plan-badge">Most Popular</span>
+      <div class="plan-icon">🍽️</div>
+      <div class="plan-name">Standard</div>
+      <div class="plan-target">Growing restaurants ready for online ordering</div>
+      <div class="price-row">
+        <span class="price-curr">₹</span>
+        <span class="price-amt" id="price-standard">1,999</span>
+      </div>
+      <div class="price-per">/month</div>
+      <div class="price-annual-note" id="note-standard">₹19,990/yr · saves ₹3,998</div>
+      <div class="plan-divider"></div>
+      <ul class="plan-features">
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#3db870" stroke-width="1.5" stroke-linecap="round"/></svg></span>Everything in Basic</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#3db870" stroke-width="1.5" stroke-linecap="round"/></svg></span>Online ordering system</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#3db870" stroke-width="1.5" stroke-linecap="round"/></svg></span>UPI / cards / wallets</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#3db870" stroke-width="1.5" stroke-linecap="round"/></svg></span>Order management dashboard</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#3db870" stroke-width="1.5" stroke-linecap="round"/></svg></span>Up to 5 pages website</li>
+        <li class="dim"><span class="feat-x"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="rgba(255,255,255,.4)" stroke-width="1.5" stroke-linecap="round"/></svg></span>Loyalty programme</li>
+      </ul>
+      <a href="#" class="plan-cta" data-plan="Standard" data-monthly="1999" data-annual="19990" role="button" aria-label="Get started with Standard plan">Get started →</a>
+    </div>
+
+    <!-- Professional -->
+    <div class="plan-card" role="article" aria-label="Professional Plan">
+      <div class="plan-icon">🏆</div>
+      <div class="plan-name">Professional</div>
+      <div class="plan-target">Established restaurants wanting analytics & loyalty</div>
+      <div class="price-row">
+        <span class="price-curr">₹</span>
+        <span class="price-amt" id="price-pro">2,999</span>
+      </div>
+      <div class="price-per">/month</div>
+      <div class="price-annual-note" id="note-pro">₹29,990/yr · saves ₹5,998</div>
+      <div class="plan-divider"></div>
+      <ul class="plan-features">
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Everything in Standard</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Sales analytics &amp; reports</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Customer loyalty programme</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Branded website (10 pages)</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Priority support</li>
+        <li class="dim"><span class="feat-x"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span>Zomato / Swiggy integration</li>
+      </ul>
+      <a href="#" class="plan-cta" data-plan="Professional" data-monthly="2999" data-annual="29990" role="button" aria-label="Get started with Professional plan">Get started →</a>
+    </div>
+
+    <!-- Enterprise -->
+    <div class="plan-card" role="article" aria-label="Enterprise Plan">
+      <div class="plan-icon">🏢</div>
+      <div class="plan-name">Enterprise</div>
+      <div class="plan-target">Restaurant chains, multi-outlet groups, franchises</div>
+      <div class="price-row">
+        <span class="price-curr">₹</span>
+        <span class="price-amt" id="price-ent">4,999</span>
+      </div>
+      <div class="price-per">/month</div>
+      <div class="price-annual-note" id="note-ent">₹49,990/yr · saves ₹9,998</div>
+      <div class="plan-divider"></div>
+      <ul class="plan-features">
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Everything in Professional</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Multi-branch management</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>AI menu recommendations</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Zomato / Swiggy integration</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>Dedicated account manager</li>
+        <li><span class="feat-check"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span>24/7 priority support</li>
+      </ul>
+      <a href="#" class="plan-cta" data-plan="Enterprise" data-monthly="4999" data-annual="49990" role="button" aria-label="Get started with Enterprise plan">Get started →</a>
+    </div>
+
+  </div><!-- /plans-grid -->
+
+  <!-- Comparison table -->
+  <div class="compare-section">
+    <div class="section-heading">Compare all features</div>
+    <div class="section-sub">See exactly what's included in each plan</div>
+    <div class="table-scroll" role="region" aria-label="Feature comparison table">
+      <table class="cmp-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Basic</th>
+            <th class="feat-col">Standard</th>
+            <th>Professional</th>
+            <th>Enterprise</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="grp"><td colspan="5">Pricing</td></tr>
+          <tr><td>Monthly price</td><td>₹999</td><td class="feat-col"><span class="t-val">₹1,999</span></td><td>₹2,999</td><td>₹4,999</td></tr>
+          <tr><td>Annual price/mo</td><td>₹832</td><td class="feat-col"><span class="t-val">₹1,666</span></td><td>₹2,499</td><td>₹4,166</td></tr>
+          <tr><td>Annual savings</td><td>₹1,998</td><td class="feat-col"><span class="t-val">₹3,998</span></td><td>₹5,998</td><td>₹9,998</td></tr>
+          <tr class="grp"><td colspan="5">Website</td></tr>
+          <tr><td>Restaurant website</td><td><span class="t-val">3 pages</span></td><td class="feat-col"><span class="t-val">5 pages</span></td><td><span class="t-val">10 pages</span></td><td><span class="t-val">Unlimited</span></td></tr>
+          <tr><td>Custom domain</td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr><td>Free SSL certificate</td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr class="grp"><td colspan="5">Menu & Ordering</td></tr>
+          <tr><td>Digital QR menu</td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr><td>Online ordering system</td><td><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr><td>UPI / card payments</td><td><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr class="grp"><td colspan="5">Analytics & Growth</td></tr>
+          <tr><td>Order dashboard</td><td><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr><td>Sales analytics</td><td><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr><td>Loyalty programme</td><td><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr><td>Zomato / Swiggy sync</td><td><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr class="grp"><td colspan="5">Support</td></tr>
+          <tr><td>WhatsApp support</td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr><td>Priority support</td><td><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr><td>Dedicated account manager</td><td><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td class="feat-col"><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-no"><svg viewBox="0 0 10 10" fill="none"><path d="M3 3l4 4M7 3l-4 4" stroke="#9a9890" stroke-width="1.5" stroke-linecap="round"/></svg></span></td><td><span class="t-yes"><svg viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#22a05a" stroke-width="1.5" stroke-linecap="round"/></svg></span></td></tr>
+          <tr><td>Support hours</td><td><span class="t-val">10am–7pm</span></td><td class="feat-col"><span class="t-val">10am–7pm</span></td><td><span class="t-val">8am–9pm</span></td><td><span class="t-val">24/7</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <div class="section-heading">Frequently asked questions</div>
+    <div class="section-sub">Still unsure? Call us on <a href="tel:+917404801932" style="color:var(--g500)">+91 74048 01932</a></div>
+    <div class="faq-grid">
+      <div class="faq-item"><div class="faq-q">Can I change my plan later?</div><div class="faq-a">Yes. You can upgrade or downgrade at any time. Upgrades take effect immediately; downgrades apply at the next billing cycle.</div></div>
+      <div class="faq-item"><div class="faq-q">Is there a setup fee?</div><div class="faq-a">No. Setup is completely free on all plans. Our onboarding team will configure your website and QR menu at no extra charge.</div></div>
+      <div class="faq-item"><div class="faq-q">What payment methods do you accept?</div><div class="faq-a">We accept UPI, all debit/credit cards (Visa, Mastercard, RuPay), net banking, and digital wallets via Razorpay, PhonePe, and Paytm.</div></div>
+      <div class="faq-item"><div class="faq-q">Can I get a refund if I'm not satisfied?</div><div class="faq-a">Yes. We offer a full refund within 24 hours of your first subscription if no setup work has been done. See our Refund Policy for details.</div></div>
+      <div class="faq-item"><div class="faq-q">How quickly will my restaurant be live?</div><div class="faq-a">Most restaurants are live within 48–72 hours of subscribing. Our team will WhatsApp you within 30 minutes of payment to schedule onboarding.</div></div>
+      <div class="faq-item"><div class="faq-q">Do you charge a commission on orders?</div><div class="faq-a">No. MenuVora charges only the flat subscription fee. All order revenue goes directly to your restaurant — no per-order commission ever.</div></div>
+    </div>
+  </div>
+
+  <!-- Bottom CTA -->
+  <div class="bottom-cta">
+    <h2>Ready to grow your<br><em>restaurant online?</em></h2>
+    <p>Join hundreds of restaurants already using MenuVora. Start in under 5 minutes.</p>
+    <div class="btn-group">
+      <a href="#" class="btn-primary" data-plan="Standard" data-monthly="1999" data-annual="19990" role="button">Start with Standard →</a>
+      <a href="tel:+917404801932" class="btn-secondary" role="button">📞 Talk to us first</a>
+    </div>
+  </div>
+
+  <!-- Footer strip on pricing page -->
+  <div class="pricing-footer-strip">
+    <span>© 2026 MenuVora AI Systems Pvt. Ltd. · CIN: U62099HR2026PTC142578</span>
+    <button class="mv-nav-btn" style="background:none;border:none;color:var(--n400);font-size:12px;padding:0;cursor:pointer;" data-page="compliance" data-section="about">About</button>
+    <button class="mv-nav-btn" style="background:none;border:none;color:var(--n400);font-size:12px;padding:0;cursor:pointer;" data-page="compliance" data-section="terms">Terms</button>
+    <button class="mv-nav-btn" style="background:none;border:none;color:var(--n400);font-size:12px;padding:0;cursor:pointer;" data-page="compliance" data-section="privacy">Privacy</button>
+    <button class="mv-nav-btn" style="background:none;border:none;color:var(--n400);font-size:12px;padding:0;cursor:pointer;" data-page="compliance" data-section="refund">Refund Policy</button>
+    <button class="mv-nav-btn" style="background:none;border:none;color:var(--n400);font-size:12px;padding:0;cursor:pointer;" data-page="compliance" data-section="payment">Payment Info</button>
+    <a href="mailto:menuvoraai@gmail.com" style="color:var(--n400);text-decoration:none;">menuvoraai@gmail.com</a>
+  </div>
+
+</div><!-- /pricing-wrap -->
+</div><!-- /page-pricing -->
+
+
+<!-- ═══════════════════════════
+     CHECKOUT MODAL
+═══════════════════════════ -->
+<div id="modal-overlay" role="dialog" aria-modal="true" aria-label="Checkout">
+  <div id="modal-box">
+
+    <button class="modal-close" id="modal-close-btn" aria-label="Close checkout">×</button>
+
+    <!-- Plan header -->
+    <div class="modal-plan-header">
+      <div>
+        <div class="modal-plan-title" id="modal-plan-name">Standard Plan</div>
+        <div class="modal-plan-sub"   id="modal-plan-desc">Online ordering + UPI/card payments</div>
+      </div>
+      <div class="modal-price-block">
+        <div class="modal-price-amt" id="modal-price-display">₹1,999</div>
+        <div class="modal-price-per" id="modal-price-per">per month</div>
+      </div>
+    </div>
+    <div class="modal-divider"></div>
+
+    <!-- Step 1: fill details -->
+    <div id="modal-step1">
+      <div class="form-label">Your details</div>
+      <div class="form-fields">
+        <input class="form-input" id="inp-name"  type="text"  inputmode="text"  autocomplete="name"  placeholder="Restaurant / owner name *" aria-label="Name" aria-required="true">
+        <input class="form-input" id="inp-email" type="email" inputmode="email" autocomplete="email" placeholder="Email address *" aria-label="Email" aria-required="true">
+        <input class="form-input" id="inp-phone" type="tel"   inputmode="numeric" autocomplete="tel"  placeholder="Mobile number (10 digits) *" aria-label="Phone" aria-required="true" maxlength="10">
+        <input class="form-input" id="inp-gst"   type="text"  inputmode="text"  autocomplete="off"   placeholder="GST number (optional)" aria-label="GST number" maxlength="15">
+      </div>
+
+      <!-- Billing toggle in modal -->
+      <div class="modal-billing-row">
+        <button class="modal-bill-btn active" id="modal-btn-m" aria-pressed="true">Monthly</button>
+        <button class="modal-bill-btn"        id="modal-btn-a" aria-pressed="false">Annual &nbsp;<span class="save-chip">Save 17%</span></button>
+      </div>
+
+      <!-- Error -->
+      <div id="modal-error" role="alert" aria-live="assertive"></div>
+
+      <!-- Payment gateway -->
+      <div class="pg-label">Pay with</div>
+      <div class="pg-grid">
+        <button class="pg-btn active" id="pg-razorpay" aria-pressed="true"  aria-label="Pay with Razorpay"><span class="pg-icon">💳</span>Razorpay</button>
+        <button class="pg-btn"        id="pg-phonepe"  aria-pressed="false" aria-label="Pay with PhonePe"><span class="pg-icon">📱</span>PhonePe</button>
+        <button class="pg-btn"        id="pg-paytm"    aria-pressed="false" aria-label="Pay with Paytm"><span class="pg-icon">🏦</span>Paytm</button>
+      </div>
+      <div id="pg-note">✓ Supports UPI, cards, net banking, wallets, EMI. Most popular in India.</div>
+
+      <button class="pay-btn" id="pay-btn">
+        <span id="pay-btn-text">Proceed to Pay →</span>
+        <span id="pay-btn-spinner" style="display:none;">⏳ Processing…</span>
+      </button>
+      <div class="ssl-note">🔒 256-bit SSL encryption · PCI-DSS compliant · Your data is safe</div>
+    </div>
+
+    <!-- Step 2: success screen -->
+    <div id="modal-step2">
+      <div class="success-icon">✓</div>
+      <div class="success-title">Payment received!</div>
+      <div class="success-sub">Our team will WhatsApp you within <strong>30 minutes</strong> to complete setup and get your restaurant live.</div>
+      <div class="success-txn" id="success-txn-id"></div>
+      <button class="pay-btn" id="success-done-btn" style="max-width:200px;margin:0 auto;">Done</button>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════
+     COMPLIANCE PAGE
+═══════════════════════════ -->
+<div class="mv-page" id="page-compliance">
+<div class="compliance-layout">
+
+  <!-- Sidebar -->
+  <nav class="comp-sidebar" aria-label="Compliance navigation">
+    <div class="comp-sidebar-label">Company</div>
+    <a href="#sec-about"   class="active" data-section="about"><span class="comp-sidebar-dot"></span>About Us</a>
+    <a href="#sec-contact" data-section="contact"><span class="comp-sidebar-dot"></span>Contact Us</a>
+    <div class="comp-sidebar-sep"></div>
+    <div class="comp-sidebar-label">Legal</div>
+    <a href="#sec-terms"   data-section="terms"><span class="comp-sidebar-dot"></span>Terms &amp; Conditions</a>
+    <a href="#sec-privacy" data-section="privacy"><span class="comp-sidebar-dot"></span>Privacy Policy</a>
+    <a href="#sec-refund"  data-section="refund"><span class="comp-sidebar-dot"></span>Refund Policy</a>
+    <div class="comp-sidebar-sep"></div>
+    <div class="comp-sidebar-label">Payments</div>
+    <a href="#sec-payment" data-section="payment"><span class="comp-sidebar-dot"></span>Payment Flow</a>
+  </nav>
+
+  <!-- Main content -->
+  <main class="comp-main">
+
+    <!-- 1. About -->
+    <section class="comp-section" id="sec-about">
+      <div class="comp-badge">01 — About us</div>
+      <h2>About MenuVora AI Systems</h2>
+      <div class="comp-meta">Last updated: March 2026 · MenuVora AI Systems Private Limited</div>
+      <p><strong>MenuVora AI Systems Private Limited</strong> is a technology company incorporated in India, dedicated to empowering restaurants, cafés, and food businesses with affordable digital infrastructure. We build and manage restaurant websites, digital menus, QR-based table ordering systems, and online payment solutions — all under one subscription.</p>
+      <p>Our platform enables any restaurant owner — regardless of technical background — to launch a professional online presence, accept orders directly from customers' phones via QR codes, and receive digital payments through UPI, cards, and wallets, without dependence on third-party food aggregators.</p>
+      <div class="info-grid">
+        <div class="info-card"><div class="info-card-lbl">Company name</div><div class="info-card-val">MenuVora AI Systems<br>Private Limited</div></div>
+        <div class="info-card"><div class="info-card-lbl">CIN / Registration</div><div class="info-card-val">U62099HR2026PTC142578</div></div>
+        <div class="info-card"><div class="info-card-lbl">GSTIN</div><div class="info-card-val">06AAUCM606F1Z4</div></div>
+        <div class="info-card"><div class="info-card-lbl">Registered address</div><div class="info-card-val">Plot No. 90, 2nd Floor, Cabin No. 1, Mehrauli Road, Gurugram, Haryana – 122001</div></div>
+        <div class="info-card"><div class="info-card-lbl">Nature of business</div><div class="info-card-val">SaaS / Technology Services for Food &amp; Beverage Industry</div></div>
+        <div class="info-card"><div class="info-card-lbl">Business model</div><div class="info-card-val">Subscription-based (monthly &amp; annual)</div></div>
+      </div>
+      <div class="highlight-box"><p>MenuVora operates solely as a technology service provider. We are not a food delivery company, marketplace, or aggregator. All food orders and customer relationships belong entirely to the subscribing restaurant.</p></div>
+    </section>
+
+    <!-- 2. Contact -->
+    <section class="comp-section" id="sec-contact">
+      <div class="comp-badge">02 — Contact us</div>
+      <h2>Get in Touch</h2>
+      <div class="comp-meta">We respond to all queries within 24 business hours</div>
+      <div class="info-grid">
+        <div class="info-card"><div class="info-card-lbl">Email</div><div class="info-card-val"><a href="mailto:menuvoraai@gmail.com">menuvoraai@gmail.com</a></div></div>
+        <div class="info-card"><div class="info-card-lbl">Phone / WhatsApp</div><div class="info-card-val"><a href="tel:+917404801932">+91 74048 01932</a></div></div>
+        <div class="info-card"><div class="info-card-lbl">Support hours</div><div class="info-card-val">Mon – Sat · 10:00 AM – 7:00 PM IST</div></div>
+        <div class="info-card"><div class="info-card-lbl">Registered office</div><div class="info-card-val">Plot No. 90, 2nd Floor, Cabin No. 1, Mehrauli Road, Gurugram, Haryana – 122001, India</div></div>
+      </div>
+      <h3>Grievance Officer</h3>
+      <div class="info-card"><div class="info-card-lbl">Grievance officer contact</div><div class="info-card-val">MenuVora AI Systems Pvt. Ltd.<br>Email: <a href="mailto:menuvoraai@gmail.com">menuvoraai@gmail.com</a><br>Phone: <a href="tel:+917404801932">+91 74048 01932</a></div></div>
+      <div class="highlight-box" style="margin-top:18px;"><p>We acknowledge all grievances within <strong>48 hours</strong> and aim to resolve them within <strong>7 working days</strong> per Consumer Protection (E-Commerce) Rules, 2020.</p></div>
+    </section>
+
+    <!-- 3. Terms -->
+    <section class="comp-section" id="sec-terms">
+      <div class="comp-badge">03 — Terms &amp; Conditions</div>
+      <h2>Terms &amp; Conditions</h2>
+      <div class="comp-meta">Effective: 1 March 2026 · Applies to all MenuVora subscription plans</div>
+      <p>These Terms govern your use of services provided by <strong>MenuVora AI Systems Private Limited</strong>. By subscribing, you agree to be bound by these Terms.</p>
+      <h3>1. Eligibility</h3>
+      <ul><li>You are at least 18 years of age.</li><li>You have legal authority to enter this agreement on behalf of your business.</li><li>Your business operates in compliance with applicable laws.</li><li>All information provided during registration is accurate.</li></ul>
+      <h3>2. Subscription &amp; Billing</h3>
+      <ul><li>Subscriptions renew automatically at the start of each billing cycle.</li><li>Annual plans are billed upfront (equivalent to 10 months' pricing).</li><li>MenuVora reserves the right to revise pricing with 30 days' prior notice.</li><li>All prices are inclusive of applicable GST unless stated otherwise.</li></ul>
+      <h3>3. Acceptable use</h3>
+      <p>You agree not to use MenuVora to sell prohibited goods, misrepresent your business, engage in fraudulent transactions, or interfere with platform operations.</p>
+      <h3>4. Intellectual property</h3>
+      <p>All platform code, designs, and templates remain the exclusive property of MenuVora AI Systems Private Limited. You receive a limited, non-exclusive, non-transferable licence during active subscription.</p>
+      <h3>5. Limitation of liability</h3>
+      <p>Our maximum liability shall not exceed total subscription fees paid in the preceding 3 months.</p>
+      <h3>6. Governing law</h3>
+      <p>These Terms are governed by the laws of India. Disputes are subject to the exclusive jurisdiction of courts in <strong>Gurugram, Haryana</strong>.</p>
+    </section>
+
+    <!-- 4. Privacy -->
+    <section class="comp-section" id="sec-privacy">
+      <div class="comp-badge">04 — Privacy Policy</div>
+      <h2>Privacy Policy</h2>
+      <div class="comp-meta">Effective: 1 March 2026 · Compliant with IT Act 2000 &amp; PDPB 2023</div>
+      <p>MenuVora is committed to protecting the privacy of all platform users.</p>
+      <h3>1. Information we collect</h3>
+      <ul><li>Business name, owner name, contact details, email, mobile number</li><li>GST number (for invoicing and compliance)</li><li>Menu content and photos uploaded to the platform</li><li>Device type and browser info (for platform optimisation)</li></ul>
+      <h3>2. How we use it</h3>
+      <ul><li>To manage your account and subscription</li><li>To process payments and generate invoices</li><li>To send order notifications via WhatsApp and email</li><li>To improve platform features</li><li>To comply with legal obligations</li></ul>
+      <h3>3. Data sharing</h3>
+      <p>MenuVora does <strong>not</strong> sell, rent, or trade personal data. We share data only with payment gateways (to process transactions), cloud hosting providers, and legal authorities when required by law.</p>
+      <h3>4. Security</h3>
+      <p>All data in transit is encrypted using 256-bit SSL. Payment card and UPI details are never stored on MenuVora servers. All payment processing is handled by PCI-DSS compliant gateway partners.</p>
+      <h3>5. Your rights</h3>
+      <p>You may access, correct, or request deletion of your personal data by emailing <a href="mailto:menuvoraai@gmail.com">menuvoraai@gmail.com</a>.</p>
+    </section>
+
+    <!-- 5. Refund -->
+    <section class="comp-section" id="sec-refund">
+      <div class="comp-badge">05 — Refund Policy</div>
+      <h2>Refund &amp; Cancellation Policy</h2>
+      <div class="comp-meta">Effective: 1 March 2026 · Per Consumer Protection Act 2019</div>
+      <div class="highlight-box"><p>MenuVora provides SaaS — a digital, intangible service. There is no physical product to return. The refund policy below applies to subscription fees paid to MenuVora.</p></div>
+      <h3>Refund eligibility</h3>
+      <div class="table-scroll">
+        <table class="policy-table">
+          <thead><tr><th>Scenario</th><th>Eligibility</th><th>Timeline</th></tr></thead>
+          <tbody>
+            <tr><td>Duplicate payment (charged twice)</td><td style="color:#167a42;font-weight:500;">Full refund</td><td>5–7 working days</td></tr>
+            <tr><td>Payment deducted, subscription not activated</td><td style="color:#167a42;font-weight:500;">Full refund or activation</td><td>2–3 working days</td></tr>
+            <tr><td>Cancellation within 24 hours (no setup done)</td><td style="color:#167a42;font-weight:500;">Full refund</td><td>5–7 working days</td></tr>
+            <tr><td>Cancellation after 24 hours of activation</td><td style="color:#d0412a;font-weight:500;">No refund for current period</td><td>—</td></tr>
+            <tr><td>Annual plan — cancellation within 7 days</td><td style="color:#167a42;font-weight:500;">Pro-rata refund for unused months</td><td>7–10 working days</td></tr>
+            <tr><td>Annual plan — cancellation after 7 days</td><td style="color:#d0412a;font-weight:500;">No refund; service continues</td><td>—</td></tr>
+            <tr><td>Service unavailability &gt;48 hrs (MenuVora fault)</td><td style="color:#167a42;font-weight:500;">Pro-rata credit or refund</td><td>Within 10 working days</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>How to request a refund</h3>
+      <ol>
+        <li>Email <a href="mailto:menuvoraai@gmail.com">menuvoraai@gmail.com</a> with subject: <strong>"Refund Request – [Your Order ID]"</strong></li>
+        <li>Include your registered mobile number, payment transaction ID, and reason</li>
+        <li>Our team will acknowledge within 48 hours</li>
+        <li>Approved refunds are credited to the original payment method within 5–10 working days</li>
+      </ol>
+      <div class="warning-box"><p><strong>Note:</strong> Payment gateway transaction fees (Razorpay/PhonePe/Paytm) are non-refundable as they are charged by the respective gateway and are outside MenuVora's control.</p></div>
+    </section>
+
+    <!-- 6. Payment -->
+    <section class="comp-section" id="sec-payment">
+      <div class="comp-badge">06 — Payment Flow</div>
+      <h2>Payment Flow &amp; Security</h2>
+      <div class="comp-meta">Applicable to all subscription transactions on the MenuVora platform</div>
+      <h3>Supported gateways &amp; methods</h3>
+      <div class="pg-badge-row">
+        <div class="pg-badge-item">💳 Razorpay</div>
+        <div class="pg-badge-item">📱 PhonePe</div>
+        <div class="pg-badge-item">🏦 Paytm</div>
+        <div class="pg-badge-item">🔒 UPI (all apps)</div>
+        <div class="pg-badge-item">💰 Net Banking</div>
+        <div class="pg-badge-item">🃏 Credit / Debit Cards</div>
+        <div class="pg-badge-item">📲 Digital Wallets</div>
+      </div>
+      <h3>Step-by-step payment flow</h3>
+      <div class="flow-list">
+        <div class="flow-item green"><div class="flow-num">1</div><div><div class="flow-title">Customer selects a plan</div><div class="flow-desc">Clicks "Get started" on the chosen plan (Basic ₹999, Standard ₹1,999, Professional ₹2,999, or Enterprise ₹4,999).</div></div></div>
+        <div class="flow-item green"><div class="flow-num">2</div><div><div class="flow-title">Contact details captured</div><div class="flow-desc">Secure checkout collects name, email, mobile, optional GST, and billing preference. All data transmitted over HTTPS/SSL.</div></div></div>
+        <div class="flow-item green"><div class="flow-num">3</div><div><div class="flow-title">Payment gateway session initiated</div><div class="flow-desc">Subscriber selects gateway. A payment session is created using the gateway's official SDK. MenuVora never handles raw card or UPI credentials.</div></div></div>
+        <div class="flow-item green"><div class="flow-num">4</div><div><div class="flow-title">Payment authenticated</div><div class="flow-desc">Gateway processes the transaction using 3D Secure (cards) or UPI PIN. This step is entirely within the gateway's secure environment.</div></div></div>
+        <div class="flow-item green"><div class="flow-num">5</div><div><div class="flow-title">Webhook confirmation</div><div class="flow-desc">Gateway sends an HMAC-SHA256 signed webhook to MenuVora's server. MenuVora verifies the signature before activating the subscription.</div></div></div>
+        <div class="flow-item green"><div class="flow-num">6</div><div><div class="flow-title">Subscription activated</div><div class="flow-desc">Account activated immediately. Confirmation sent via WhatsApp and email with transaction ID and onboarding next steps. GST invoice emailed within 24 hours.</div></div></div>
+      </div>
+      <h3>Security standards</h3>
+      <div class="table-scroll">
+        <table class="policy-table">
+          <thead><tr><th>Standard</th><th>Details</th></tr></thead>
+          <tbody>
+            <tr><td><strong>SSL/TLS Encryption</strong></td><td>All data in transit encrypted with 256-bit SSL. MenuVora runs exclusively on HTTPS.</td></tr>
+            <tr><td><strong>PCI-DSS Compliance</strong></td><td>Card data never stored on MenuVora servers. All card processing by PCI-DSS Level 1 certified gateways.</td></tr>
+            <tr><td><strong>3D Secure (3DS)</strong></td><td>All card transactions authenticated via RBI-mandated 3D Secure or OTP.</td></tr>
+            <tr><td><strong>Webhook Verification</strong></td><td>All payment confirmations verified using HMAC-SHA256 signatures.</td></tr>
+            <tr><td><strong>No card storage</strong></td><td>MenuVora does not store, log, or process raw card numbers, CVVs, or UPI credentials.</td></tr>
+            <tr><td><strong>RBI Compliance</strong></td><td>All payment flows comply with RBI guidelines including tokenisation and two-factor authentication.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Merchant name on bank statements</h3>
+      <div class="info-card" style="margin-top:10px;max-width:360px;"><div class="info-card-lbl">Appears as</div><div class="info-card-val" style="font-family:var(--fH);font-size:16px;font-weight:700;">MENUVORA AI SYSTEMS PVT LTD</div></div>
+      <div class="highlight-box" style="margin-top:20px;"><p>MenuVora never asks for OTPs, card numbers, CVVs, UPI PINs, or banking passwords over phone, email, or WhatsApp. Report any such request to <a href="mailto:menuvoraai@gmail.com">menuvoraai@gmail.com</a>.</p></div>
+    </section>
+
+  </main>
+</div><!-- /compliance-layout -->
+</div><!-- /page-compliance -->
+
+
+<!-- ═══════════════════════════
+     SITE FOOTER
+═══════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <p><strong>MenuVora AI Systems Private Limited</strong></p>
+  <p>Plot No. 90, 2nd Floor, Cabin No. 1, Mehrauli Road, Gurugram, Haryana – 122001, India</p>
+  <div class="footer-links">
+    <a href="mailto:menuvoraai@gmail.com">menuvoraai@gmail.com</a>
+    <a href="tel:+917404801932">+91 74048 01932</a>
+    <button style="background:none;border:none;cursor:pointer;font-size:12px;color:rgba(255,255,255,.4);font-family:var(--fB);" data-page="compliance" data-section="about">About</button>
+    <button style="background:none;border:none;cursor:pointer;font-size:12px;color:rgba(255,255,255,.4);font-family:var(--fB);" data-page="compliance" data-section="terms">Terms</button>
+    <button style="background:none;border:none;cursor:pointer;font-size:12px;color:rgba(255,255,255,.4);font-family:var(--fB);" data-page="compliance" data-section="privacy">Privacy</button>
+    <button style="background:none;border:none;cursor:pointer;font-size:12px;color:rgba(255,255,255,.4);font-family:var(--fB);" data-page="compliance" data-section="refund">Refund</button>
+    <button style="background:none;border:none;cursor:pointer;font-size:12px;color:rgba(255,255,255,.4);font-family:var(--fB);" data-page="compliance" data-section="payment">Payments</button>
+  </div>
+  <div class="footer-cin">CIN: U62099HR2026PTC142578 &nbsp;·&nbsp; GSTIN: 06AAUCM606F1Z4 &nbsp;·&nbsp; © 2026 MenuVora AI Systems Pvt. Ltd. All rights reserved.</div>
+</footer>
+
+
+<!-- Razorpay SDK — single load -->
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+<script>
+/* ════════════════════════════════════════════════════
+   CONFIGURATION
+   ─ BACKEND_URL: where your Node.js server runs
+     Local testing:  http://localhost:3000
+     After deploy:   https://menuvora.in  (or your server URL)
+════════════════════════════════════════════════════ */
+var BACKEND_URL   = '';           // Empty = uses same origin automatically (works on PC and mobile)
+var RZP_KEY_ID    = '';           // Filled by server on create-order response
+var BRAND_NAME    = 'MenuVora AI Systems';
+var BRAND_LOGO    = '';           // Optional: your logo URL
+
+/* ════════════════════════════════════════════════════
+   STATE
+════════════════════════════════════════════════════ */
+var isAnnual      = false;
+var modalIsAnnual = false;
+var selPlan = '', selMonthly = 0, selAnnual = 0, selPG = 'razorpay';
+
+var prices = {
+  basic:    { m: '999',   a: '832',   mRaw: 999,   aRaw: 9990  },
+  standard: { m: '1,999', a: '1,666', mRaw: 1999,  aRaw: 19990 },
+  pro:      { m: '2,999', a: '2,499', mRaw: 2999,  aRaw: 29990 },
+  ent:      { m: '4,999', a: '4,166', mRaw: 4999,  aRaw: 49990 }
+};
+
+var planDescs = {
+  'Basic':        'Restaurant website, QR menu & WhatsApp alerts',
+  'Standard':     'Online ordering + UPI/card payments + dashboard',
+  'Professional': 'Analytics, loyalty programme & branded website',
+  'Enterprise':   'Multi-branch, AI, Zomato/Swiggy & 24/7 support'
+};
+
+var pgNotes = {
+  razorpay: '✓ UPI, all cards, net banking, wallets, EMI. Most popular in India.',
+  phonepe:  '✓ PhonePe UPI, credit/debit cards, net banking. Redirects to PhonePe page.',
+  paytm:    '✓ Paytm Wallet, UPI, cards, net banking & Paytm Postpaid.'
+};
+
+/* ════════════════════════════════════════════════════
+   API HELPER
+════════════════════════════════════════════════════ */
+function apiPost(endpoint, body) {
+  return fetch((BACKEND_URL || '') + endpoint, {
+    method:  'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body:    JSON.stringify(body),
+  }).then(function(r) {
+    return r.json().then(function(data) {
+      if (!r.ok) throw new Error(data.error || 'Server error (' + r.status + ')');
+      return data;
+    });
+  });
+}
+
+function apiGet(endpoint) {
+  return fetch((BACKEND_URL || '') + endpoint)
+    .then(function(r) { return r.json(); });
+}
+
+/* ════════════════════════════════════════════════════
+   PAGE SWITCHER
+════════════════════════════════════════════════════ */
+function showPage(page, section) {
+  var pricingEl    = document.getElementById('page-pricing');
+  var complianceEl = document.getElementById('page-compliance');
+  if (pricingEl)    pricingEl.classList.toggle('visible', page === 'pricing');
+  if (complianceEl) complianceEl.classList.toggle('visible', page === 'compliance');
+
+  document.querySelectorAll('.mv-nav-btn').forEach(function(btn) {
+    btn.classList.remove('active');
+  });
+  var activeId = page === 'pricing' ? 'nav-pricing' : ('nav-' + (section || 'about'));
+  var activeEl = document.getElementById(activeId);
+  if (activeEl) activeEl.classList.add('active');
+
+  window.scrollTo(0, 0);
+  if (page === 'compliance' && section) {
+    setTimeout(function() {
+      var target = document.getElementById('sec-' + section);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 60);
+  }
+
+  if (page === 'compliance') {
+    document.querySelectorAll('.comp-sidebar a').forEach(function(a) {
+      a.classList.toggle('active', a.getAttribute('data-section') === (section || 'about'));
+    });
+  }
+}
+
+/* ════════════════════════════════════════════════════
+   BILLING TOGGLE (pricing page)
+════════════════════════════════════════════════════ */
+function setMonthly() {
+  isAnnual = false;
+  var bm = document.getElementById('btn-monthly');
+  var ba = document.getElementById('btn-annual');
+  if (bm) bm.classList.add('active');
+  if (ba) ba.classList.remove('active');
+  document.getElementById('price-basic').textContent    = prices.basic.m;
+  document.getElementById('price-standard').textContent = prices.standard.m;
+  document.getElementById('price-pro').textContent      = prices.pro.m;
+  document.getElementById('price-ent').textContent      = prices.ent.m;
+  ['note-basic','note-standard','note-pro','note-ent'].forEach(function(id) {
+    var el = document.getElementById(id); if (el) el.classList.remove('show');
+  });
+}
+
+function setAnnual() {
+  isAnnual = true;
+  var bm = document.getElementById('btn-monthly');
+  var ba = document.getElementById('btn-annual');
+  if (bm) bm.classList.remove('active');
+  if (ba) ba.classList.add('active');
+  document.getElementById('price-basic').textContent    = prices.basic.a;
+  document.getElementById('price-standard').textContent = prices.standard.a;
+  document.getElementById('price-pro').textContent      = prices.pro.a;
+  document.getElementById('price-ent').textContent      = prices.ent.a;
+  ['note-basic','note-standard','note-pro','note-ent'].forEach(function(id) {
+    var el = document.getElementById(id); if (el) el.classList.add('show');
+  });
+}
+
+/* ════════════════════════════════════════════════════
+   CHECKOUT MODAL
+════════════════════════════════════════════════════ */
+function openCheckout(plan, monthly, annual) {
+  selPlan       = plan;
+  selMonthly    = parseInt(monthly, 10);
+  selAnnual     = parseInt(annual, 10);
+  modalIsAnnual = isAnnual;
+
+  document.getElementById('modal-plan-name').textContent = plan + ' Plan';
+  document.getElementById('modal-plan-desc').textContent = planDescs[plan] || '';
+  document.getElementById('modal-step1').style.display   = 'block';
+  document.getElementById('modal-step2').style.display   = 'none';
+  document.getElementById('modal-error').style.display   = 'none';
+  document.getElementById('modal-error').textContent     = '';
+  setPayBtn(false);
+
+  updateModalBillingUI();
+  updateModalPrice();
+  selectPG('razorpay');
+
+  var ov = document.getElementById('modal-overlay');
+  ov.style.display = 'block';
+  document.body.style.overflow = 'hidden';
+  document.documentElement.style.overflow = 'hidden';
+
+  setTimeout(function() {
+    var inp = document.getElementById('inp-name');
+    if (inp) inp.focus();
+  }, 150);
+}
+
+function closeCheckout() {
+  var ov = document.getElementById('modal-overlay');
+  if (ov) ov.style.display = 'none';
+  document.body.style.overflow = '';
+  document.documentElement.style.overflow = '';
+}
+
+function updateModalBillingUI() {
+  var bm = document.getElementById('modal-btn-m');
+  var ba = document.getElementById('modal-btn-a');
+  if (modalIsAnnual) {
+    if (bm) { bm.classList.remove('active'); bm.setAttribute('aria-pressed','false'); }
+    if (ba) { ba.classList.add('active');    ba.setAttribute('aria-pressed','true');  }
+  } else {
+    if (bm) { bm.classList.add('active');    bm.setAttribute('aria-pressed','true');  }
+    if (ba) { ba.classList.remove('active'); ba.setAttribute('aria-pressed','false'); }
+  }
+}
+
+function updateModalPrice() {
+  var raw = modalIsAnnual ? selAnnual : selMonthly;
+  document.getElementById('modal-price-display').textContent = '\u20b9' + raw.toLocaleString('en-IN');
+  document.getElementById('modal-price-per').textContent     = modalIsAnnual ? 'per year (billed annually)' : 'per month';
+}
+
+function modalSetMonthly() {
+  modalIsAnnual = false;
+  updateModalBillingUI();
+  updateModalPrice();
+}
+
+function modalSetAnnual() {
+  modalIsAnnual = true;
+  updateModalBillingUI();
+  updateModalPrice();
+}
+
+function selectPG(pg) {
+  selPG = pg;
+  ['razorpay','phonepe','paytm'].forEach(function(id) {
+    var btn = document.getElementById('pg-' + id);
+    if (!btn) return;
+    btn.classList.toggle('active', id === pg);
+    btn.setAttribute('aria-pressed', id === pg ? 'true' : 'false');
+  });
+  var note = document.getElementById('pg-note');
+  if (note) note.textContent = pgNotes[pg] || '';
+}
+
+function setPayBtn(loading) {
+  var btn  = document.getElementById('pay-btn');
+  var txt  = document.getElementById('pay-btn-text');
+  var spin = document.getElementById('pay-btn-spinner');
+  if (!btn) return;
+  btn.disabled           = loading;
+  txt.style.display      = loading ? 'none'   : 'inline';
+  spin.style.display     = loading ? 'inline' : 'none';
+}
+
+function showError(msg) {
+  var el = document.getElementById('modal-error');
+  if (!el) return;
+  el.textContent   = msg;
+  el.style.display = 'block';
+  el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+function hideError() {
+  var el = document.getElementById('modal-error');
+  if (el) { el.style.display = 'none'; el.textContent = ''; }
+}
+
+/* ── Validation ── */
+function validate() {
+  hideError();
+  var name  = (document.getElementById('inp-name').value  || '').trim();
+  var email = (document.getElementById('inp-email').value || '').trim();
+  var phone = (document.getElementById('inp-phone').value || '').trim();
+  if (!name)                               { showError('Please enter your restaurant or owner name.'); return false; }
+  if (!email || !/\S+@\S+\.\S+/.test(email)) { showError('Please enter a valid email address.'); return false; }
+  if (!phone || !/^[6-9]\d{9}$/.test(phone)) { showError('Please enter a valid 10-digit Indian mobile number.'); return false; }
+  return true;
+}
+
+/* ════════════════════════════════════════════════════
+   PAYMENT FLOW — BACKEND INTEGRATED
+════════════════════════════════════════════════════ */
+function proceedToPayment() {
+  if (!validate()) return;
+  setPayBtn(true);
+  hideError();
+
+  var amt   = modalIsAnnual ? selAnnual   : selMonthly;
+  var name  = document.getElementById('inp-name').value.trim();
+  var email = document.getElementById('inp-email').value.trim();
+  var phone = document.getElementById('inp-phone').value.trim();
+  var gst   = (document.getElementById('inp-gst').value || '').trim();
+
+  var orderData = {
+    plan:    selPlan,
+    billing: modalIsAnnual ? 'annual' : 'monthly',
+    amount:  amt,
+    name,  email,  phone,  gst,
+  };
+
+  if (selPG === 'razorpay')  launchRazorpay(orderData);
+  else if (selPG === 'phonepe') launchPhonePe(orderData);
+  else if (selPG === 'paytm')   launchPaytm(orderData);
+}
+
+/* ── Razorpay ── */
+function launchRazorpay(orderData) {
+  apiPost('/api/create-order', orderData)
+    .then(function(res) {
+      var options = {
+        key:         res.key,
+        order_id:    res.orderId,
+        amount:      res.amount,
+        currency:    res.currency,
+        name:        BRAND_NAME,
+        description: orderData.plan + ' Plan – ' + (modalIsAnnual ? 'Annual' : 'Monthly'),
+        image:       BRAND_LOGO || undefined,
+        prefill:     { name: orderData.name, email: orderData.email, contact: '+91' + orderData.phone },
+        notes:       { plan: orderData.plan, billing: orderData.billing, gst: orderData.gst || 'N/A' },
+        theme:       { color: '#3db870' },
+
+        handler: function(response) {
+          /* Step 2: Verify payment signature with backend */
+          apiPost('/api/verify-payment', {
+            razorpay_order_id:   response.razorpay_order_id,
+            razorpay_payment_id: response.razorpay_payment_id,
+            razorpay_signature:  response.razorpay_signature,
+          })
+          .then(function(verifyRes) {
+            if (verifyRes.success) {
+              onPaymentSuccess('Razorpay', verifyRes.txnId || response.razorpay_payment_id);
+            } else {
+              setPayBtn(false);
+              showError(verifyRes.error || 'Payment verification failed. Contact support.');
+            }
+          })
+          .catch(function(e) {
+            setPayBtn(false);
+            showError('Verification error: ' + e.message + '. Please contact support with Txn ID: ' + response.razorpay_payment_id);
+          });
+        },
+
+        modal: {
+          ondismiss: function() { setPayBtn(false); }
+        }
+      };
+
+      try {
+        var rzp = new Razorpay(options);
+        rzp.on('payment.failed', function(r) {
+          setPayBtn(false);
+          showError('Payment failed: ' + (r.error.description || 'Please try again.'));
+        });
+        rzp.open();
+      } catch(e) {
+        setPayBtn(false);
+        showError('Could not open Razorpay. Check your internet connection and try again.');
+      }
+    })
+    .catch(function(e) {
+      setPayBtn(false);
+      showError('Could not start payment: ' + e.message);
+    });
+}
+
+/* ── PhonePe ── */
+function launchPhonePe(orderData) {
+  apiPost('/api/phonepe-initiate', orderData)
+    .then(function(res) {
+      if (res.success && res.redirectUrl) {
+        /* Save context so we can restore modal on return */
+        sessionStorage.setItem('mv_pending_txn', res.txnId);
+        sessionStorage.setItem('mv_pending_plan', orderData.plan);
+
+        /* Show "Redirecting…" before navigating */
+        document.getElementById('pay-btn-text').style.display  = 'none';
+        document.getElementById('pay-btn-spinner').style.display = 'inline';
+        document.getElementById('pay-btn-spinner').textContent  = '↗ Redirecting to PhonePe…';
+
+        setTimeout(function() {
+          window.location.href = res.redirectUrl;
+        }, 800);
+      } else {
+        setPayBtn(false);
+        showError(res.error || 'PhonePe initiation failed. Please try Razorpay.');
+      }
+    })
+    .catch(function(e) {
+      setPayBtn(false);
+      showError('PhonePe error: ' + e.message + '. Please try Razorpay.');
+    });
+}
+
+/* ── Paytm ── */
+function launchPaytm(orderData) {
+  apiPost('/api/paytm-initiate', orderData)
+    .then(function(res) {
+      if (res.success && res.txnToken) {
+        /* Dynamically load Paytm JS SDK then open inline checkout */
+        var script = document.createElement('script');
+        var paytmBase = res.paytmBase || 'https://securegw-stage.paytm.in';
+        script.src  = paytmBase + '/merchantpgpui/checkoutjs/merchants/' + res.mid + '.js';
+        script.crossOrigin = 'anonymous';
+
+        script.onload = function() {
+          var config = {
+            root:        '',
+            flow:        'DEFAULT',
+            data: {
+              orderId:   res.orderId,
+              token:     res.txnToken,
+              tokenType: 'TXN_TOKEN',
+              amount:    res.amount,
+            },
+            handler: {
+              notifyMerchant: function(eventName, data) {
+                if (eventName === 'APP_CLOSED') setPayBtn(false);
+              },
+              transactionStatus: function(data) {
+                if (data.STATUS === 'TXN_SUCCESS') {
+                  onPaymentSuccess('Paytm', data.TXNID);
+                } else {
+                  setPayBtn(false);
+                  showError('Paytm payment ' + data.STATUS + '. Please try again.');
+                }
+              }
+            }
+          };
+          if (window.Paytm && window.Paytm.CheckoutJS) {
+            window.Paytm.CheckoutJS.init(config).then(function() {
+              window.Paytm.CheckoutJS.invoke();
+            }).catch(function(e) {
+              setPayBtn(false);
+              showError('Could not open Paytm: ' + e.message);
+            });
+          } else {
+            setPayBtn(false);
+            showError('Paytm SDK not loaded. Please try Razorpay.');
+          }
+        };
+
+        script.onerror = function() {
+          setPayBtn(false);
+          showError('Could not load Paytm. Please try Razorpay.');
+        };
+
+        document.head.appendChild(script);
+      } else {
+        setPayBtn(false);
+        showError(res.error || 'Paytm initiation failed. Please try Razorpay.');
+      }
+    })
+    .catch(function(e) {
+      setPayBtn(false);
+      showError('Paytm error: ' + e.message + '. Please try Razorpay.');
+    });
+}
+
+/* ── Success ── */
+function onPaymentSuccess(gateway, txnId) {
+  document.getElementById('modal-step1').style.display = 'none';
+  document.getElementById('modal-step2').style.display = 'block';
+  var txnEl = document.getElementById('success-txn-id');
+  if (txnEl && txnId) txnEl.textContent = 'Transaction ID: ' + txnId;
+  setPayBtn(false);
+}
+
+/* ════════════════════════════════════════════════════
+   CHECK FOR REDIRECT-BACK (PhonePe / Paytm)
+   After PhonePe/Paytm redirects back to your page,
+   read the URL params and show success/failure
+════════════════════════════════════════════════════ */
+function checkRedirectReturn() {
+  var params  = new URLSearchParams(window.location.search);
+  var payment = params.get('payment');
+  var txnId   = params.get('txnId');
+
+  if (payment === 'success' && txnId) {
+    /* Clean URL */
+    window.history.replaceState({}, document.title, window.location.pathname);
+    /* Show success screen */
+    var pendingPlan = sessionStorage.getItem('mv_pending_plan') || 'Standard';
+    sessionStorage.removeItem('mv_pending_txn');
+    sessionStorage.removeItem('mv_pending_plan');
+    selPlan = pendingPlan;
+    openCheckout(pendingPlan, '0', '0');
+    setTimeout(function() { onPaymentSuccess('Online Payment', txnId); }, 200);
+  } else if (payment === 'failed') {
+    window.history.replaceState({}, document.title, window.location.pathname);
+    openCheckout(sessionStorage.getItem('mv_pending_plan') || 'Standard', '0', '0');
+    setTimeout(function() {
+      showError('Payment was not completed. Please try again or choose a different payment method.');
+      setPayBtn(false);
+    }, 300);
+  }
+}
+
+/* ════════════════════════════════════════════════════
+   EVENT WIRING
+════════════════════════════════════════════════════ */
+document.addEventListener('DOMContentLoaded', function() {
+
+  /* Check if returning from PhonePe/Paytm redirect */
+  checkRedirectReturn();
+
+  /* 1. Nav buttons (data-page / data-section) */
+  document.addEventListener('click', function(e) {
+    var btn = e.target.closest('[data-page]');
+    if (!btn) return;
+    var page    = btn.getAttribute('data-page');
+    var section = btn.getAttribute('data-section') || null;
+    if (page) showPage(page, section);
+  });
+
+  /* 2. Plan CTA buttons (data-plan) */
+  document.addEventListener('click', function(e) {
+    var btn = e.target.closest('[data-plan]');
+    if (!btn || btn.hasAttribute('data-page')) return;
+    e.preventDefault();
+    openCheckout(btn.getAttribute('data-plan'), btn.getAttribute('data-monthly'), btn.getAttribute('data-annual'));
+  });
+
+  /* 3. Pricing billing toggle */
+  var btnM = document.getElementById('btn-monthly');
+  var btnA = document.getElementById('btn-annual');
+  if (btnM) btnM.addEventListener('click', setMonthly);
+  if (btnA) btnA.addEventListener('click', setAnnual);
+
+  /* 4. Modal billing toggle */
+  var mBtnM = document.getElementById('modal-btn-m');
+  var mBtnA = document.getElementById('modal-btn-a');
+  if (mBtnM) mBtnM.addEventListener('click', modalSetMonthly);
+  if (mBtnA) mBtnA.addEventListener('click', modalSetAnnual);
+
+  /* 5. Payment gateway buttons */
+  ['razorpay','phonepe','paytm'].forEach(function(pg) {
+    var btn = document.getElementById('pg-' + pg);
+    if (btn) btn.addEventListener('click', function() { selectPG(pg); });
+  });
+
+  /* 6. Pay button */
+  var payBtn = document.getElementById('pay-btn');
+  if (payBtn) payBtn.addEventListener('click', proceedToPayment);
+
+  /* 7. Close modal */
+  var closeBtn = document.getElementById('modal-close-btn');
+  if (closeBtn) closeBtn.addEventListener('click', closeCheckout);
+
+  /* 8. Success Done button */
+  var doneBtn = document.getElementById('success-done-btn');
+  if (doneBtn) doneBtn.addEventListener('click', closeCheckout);
+
+  /* 9. Click outside modal */
+  var overlay = document.getElementById('modal-overlay');
+  if (overlay) {
+    overlay.addEventListener('click', function(e) {
+      if (e.target === overlay) closeCheckout();
+    });
+  }
+
+  /* 10. Escape key */
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeCheckout();
+  });
+
+  /* 11. Compliance sidebar */
+  document.querySelectorAll('.comp-sidebar a').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      e.preventDefault();
+      var section = this.getAttribute('data-section');
+      document.querySelectorAll('.comp-sidebar a').forEach(function(l) { l.classList.remove('active'); });
+      this.classList.add('active');
+      var target = document.getElementById('sec-' + section);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  /* 12. Scroll spy for compliance sidebar */
+  window.addEventListener('scroll', function() {
+    var compPage = document.getElementById('page-compliance');
+    if (!compPage || !compPage.classList.contains('visible')) return;
+    var sections = ['about','contact','terms','privacy','refund','payment'];
+    var current  = 'about';
+    sections.forEach(function(id) {
+      var el = document.getElementById('sec-' + id);
+      if (el && window.scrollY + 100 >= el.offsetTop) current = id;
+    });
+    document.querySelectorAll('.comp-sidebar a').forEach(function(a) {
+      a.classList.toggle('active', a.getAttribute('data-section') === current);
+    });
+  }, { passive: true });
+
+  /* 13. Phone input — digits only */
+  var phoneInput = document.getElementById('inp-phone');
+  if (phoneInput) {
+    phoneInput.addEventListener('input', function() {
+      this.value = this.value.replace(/\D/g, '').slice(0, 10);
+    });
+  }
+
+  /* 14. GST input — uppercase */
+  var gstInput = document.getElementById('inp-gst');
+  if (gstInput) {
+    gstInput.addEventListener('input', function() {
+      this.value = this.value.toUpperCase();
+    });
+  }
+
+  /* 15. Input focus styling */
+  document.querySelectorAll('.form-input').forEach(function(inp) {
+    inp.addEventListener('focus', function() { this.style.borderColor = '#3db870'; });
+    inp.addEventListener('blur',  function() { this.style.borderColor = '#efefec'; });
+  });
+
+  /* 16. Nav logo */
+  var logo = document.getElementById('nav-logo');
+  if (logo) logo.addEventListener('click', function() { showPage('pricing'); });
+
+});
+</script>
+</body>
+</html>
